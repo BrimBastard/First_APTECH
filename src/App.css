@@ -1,0 +1,7 @@
+h1 {
+  color: pink;
+  font-style: italic;
+}
+h1:hover {
+  color: purple;
+}
